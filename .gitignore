@@ -1,0 +1,39 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === 虚拟环境 ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.pyc
+
+# === 数据与模型（大文件，不提交） ===
+# 预训练模型权重（约 255MB，可从 HuggingFace 镜像重新下载）
+bert_model/
+# 解压后的数据集（可由 mdsd.zip 重新解压）
+extracted/
+
+# === 临时文件 ===
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+~$*
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo

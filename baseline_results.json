@@ -1,0 +1,69 @@
+{
+  "tfidf": {
+    "method": "TF-IDF + LogisticRegression",
+    "train_acc": 0.9388214285714286,
+    "val_acc": 0.8918333333333334,
+    "test_acc": 0.8776666666666667,
+    "test_f1": 0.8772164603546336,
+    "train_time": 0.6697068214416504,
+    "confusion_matrix": [
+      [
+        2644,
+        356
+      ],
+      [
+        378,
+        2622
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8749172733289212,
+        "recall": 0.8813333333333333,
+        "f1-score": 0.8781135835270674,
+        "support": 3000.0
+      },
+      "positive": {
+        "precision": 0.880456682337139,
+        "recall": 0.874,
+        "f1-score": 0.8772164603546336,
+        "support": 3000.0
+      },
+      "accuracy": 0.8776666666666667,
+      "macro avg": {
+        "precision": 0.8776869778330301,
+        "recall": 0.8776666666666666,
+        "f1-score": 0.8776650219408505,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.8776869778330302,
+        "recall": 0.8776666666666667,
+        "f1-score": 0.8776650219408505,
+        "support": 6000.0
+      }
+    },
+    "vocab_size": 50000
+  },
+  "word2vec": {
+    "method": "word2vec(dim=100) + mean-pool + LinearSVC",
+    "train_acc": 0.8106428571428571,
+    "val_acc": 0.8081666666666667,
+    "test_acc": 0.8006666666666666,
+    "test_f1": 0.7992614971466935,
+    "train_time": 34.65518403053284,
+    "w2v_time": 34.274927377700806,
+    "vocab_size": 38799,
+    "embedding_dim": 100,
+    "confusion_matrix": [
+      [
+        2423,
+        577
+      ],
+      [
+        619,
+        2381
+      ]
+    ]
+  }
+}

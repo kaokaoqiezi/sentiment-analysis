@@ -1,0 +1,23 @@
+# 文本情感分析（作业五）依赖
+# Python 3.12
+
+# 深度学习
+torch==2.5.1          # 需 GPU 版（cu121），CPU 版请自行调整
+transformers==4.46.3  # 注意：5.x 要求 torch>=2.6，本环境 torch 2.5.1 需用 4.x
+
+# 传统机器学习 / 数据处理
+scikit-learn>=1.5
+numpy>=2.0
+scipy>=1.13
+pandas>=2.0
+
+# 词向量训练
+gensim==4.4.0
+
+# 可视化
+matplotlib>=3.8
+
+# Jupyter（运行 ipynb / 导出）
+jupyter
+nbformat
+nbconvert
